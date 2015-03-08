@@ -1,6 +1,4 @@
-Welcome to the Inject-HTML-and-CSS-into-iFrame wiki!
-
-Comments/Questions:
+Inject-HTML-and-CSS-into-iFrame - Comments/Questions:
 ***
 Q:Does this work if the iFrame is on another domain?
 
